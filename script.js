@@ -201,7 +201,7 @@
     );
 
     // Nosotros image — clip reveal
-    gsap.fromTo('.nosotros-image-placeholder',
+    gsap.fromTo('.nosotros-image',
       { clipPath: 'inset(0 100% 0 0)' },
       {
         clipPath: 'inset(0 0% 0 0)', duration: 1, ease: 'power3.inOut',

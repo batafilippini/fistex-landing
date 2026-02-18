@@ -531,31 +531,16 @@ img {
   align-items: center;
 }
 
-.nosotros-image-placeholder {
-  aspect-ratio: 4/3;
-  background: var(--bg-surface);
-  border: 1px solid var(--border);
+.nosotros-image {
   border-radius: var(--radius);
-  display: flex;
-  align-items: center;
-  justify-content: center;
   overflow: hidden;
 }
 
-.placeholder-inner {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-}
-
-.placeholder-icon {
-  color: var(--text-muted);
-}
-
-.placeholder-text {
-  font-size: 0.85rem;
-  color: var(--text-muted);
+.nosotros-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius);
 }
 
 .nosotros-content p {
@@ -799,7 +784,7 @@ img {
 
 .section-header,
 .servicio-card,
-.nosotros-image-placeholder,
+.nosotros-image,
 .nosotros-content,
 .cert-card,
 .cta-card {
